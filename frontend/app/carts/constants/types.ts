@@ -1,0 +1,20 @@
+export type CartsConstants = {
+  cartsTitle: string;
+  loadingCustomers: string;
+  noCustomersFound: string;
+  loadCustomersError: string;
+  loadDetailsError: string;
+  customerId: string;
+  customerName: string;
+  totalItems: string;
+  totalValue: string;
+  actions: string;
+  details: string;
+  modalTitle: string;
+  close: string;
+  loadingDetails: string;
+  noItemsInCart: string;
+  quantity: string;
+  unitValue: string;
+  lineTotal: string;
+};
